@@ -1,7 +1,7 @@
 
 public class cloud_project {
 
-    public static void main(String[] args) {
+        public static void main(String[] args) throws Exception {
 
         System.out.println("==========================");
         System.out.println(" Welcome to HelloCloud!");
@@ -15,8 +15,8 @@ public class cloud_project {
         System.out.println("Java Version: "
                 + System.getProperty("java.version"));
 
-        System.out.println("Machine Name: "
-                + System.getenv("HOSTNAME"));
+                System.out.println("Machine Name: "
+                + java.net.InetAddress.getLocalHost().getHostName());
 
         System.out.println("==========================");
     }
